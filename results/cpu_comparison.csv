@@ -1,0 +1,5 @@
+algorithm,average_waiting_time,average_turnaround_time
+FCFS,5.8,10.2
+SJF,5.2,9.6
+Priority,6.4,10.8
+Round Robin,7.2,11.6

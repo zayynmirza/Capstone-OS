@@ -1,0 +1,4 @@
+algorithm,allocated_processes,total_processes,unallocated_processes,memory_utilization_percent,internal_fragmentation
+First Fit,3,4,1,43.59,559
+Best Fit,4,4,0,68.65,433
+Worst Fit,3,4,1,43.59,659
